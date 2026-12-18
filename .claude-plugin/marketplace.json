@@ -30,6 +30,12 @@
       "description": "Show/Hide button above the prompt toggling a pane of this session's subagents; click a row to expand its recent messages.",
       "source": "./mods/subagents",
       "category": "productivity"
+    },
+    {
+      "name": "worktree-env",
+      "description": "Copies .env files from the main checkout into a git worktree session; /copy-env on demand.",
+      "source": "./mods/worktree-env",
+      "category": "productivity"
     }
   ]
 }
