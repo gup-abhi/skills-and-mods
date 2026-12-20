@@ -1,0 +1,11 @@
+{
+  "name": "no-yes-sir",
+  "version": "0.1.0",
+  "description": "Adds a system prompt rule: judge each request as good or bad, with reasons, before planning or building it.",
+  "author": {
+    "name": "Abhishek",
+    "url": "https://github.com/gup-abhi"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gup-abhi/skills-and-mods"
+}

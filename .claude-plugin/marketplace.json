@@ -36,6 +36,12 @@
       "description": "Copies .env files from the main checkout into a git worktree session; /copy-env on demand.",
       "source": "./mods/worktree-env",
       "category": "productivity"
+    },
+    {
+      "name": "no-yes-sir",
+      "description": "Judge each request good or bad, with reasons, before planning or building it.",
+      "source": "./mods/no-yes-sir",
+      "category": "productivity"
     }
   ]
 }
