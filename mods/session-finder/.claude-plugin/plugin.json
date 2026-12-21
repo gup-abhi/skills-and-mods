@@ -1,0 +1,12 @@
+{
+  "name": "session-finder",
+  "version": "0.1.0",
+  "description": "Search every Claude Code session on this machine from a pane (/sessions), read one, and resume it here or in a new terminal.",
+  "author": {
+    "name": "Abhishek",
+    "url": "https://github.com/gup-abhi"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gup-abhi/skills-and-mods",
+  "types": "./types/index.d.ts"
+}

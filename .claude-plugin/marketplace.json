@@ -42,6 +42,12 @@
       "description": "Judge each request good or bad, with reasons, before planning or building it.",
       "source": "./mods/no-yes-sir",
       "category": "productivity"
+    },
+    {
+      "name": "session-finder",
+      "description": "Search every Claude Code session on this machine from a pane (/sessions), read one, and resume it here or in a new terminal.",
+      "source": "./mods/session-finder",
+      "category": "productivity"
     }
   ]
 }
