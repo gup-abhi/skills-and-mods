@@ -1,7 +1,7 @@
 {
   "name": "worktree-env",
-  "version": "0.1.1",
-  "description": "Copies .env files (repo root and each top-level folder) from the main checkout into a git worktree session at start, never overwriting; /copy-env runs it on demand.",
+  "version": "0.2.0",
+  "description": "Copies .env files (repo root and each top-level folder) plus each top-level folder's security/ (dev HTTPS cert) from the main checkout into every git worktree of the repo, at session start (main checkout or worktree) and after EnterWorktree / `git worktree add`, never overwriting; /copy-env runs it on demand.",
   "author": {
     "name": "Abhishek",
     "url": "https://github.com/gup-abhi"
