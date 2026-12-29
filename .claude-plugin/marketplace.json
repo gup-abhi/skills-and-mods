@@ -48,6 +48,12 @@
       "description": "Search every Claude Code session on this machine from a pane (/sessions), read one, and resume it here or in a new terminal.",
       "source": "./mods/session-finder",
       "category": "productivity"
+    },
+    {
+      "name": "dev-servers",
+      "description": "Pane (/servers) of this repo's running dev servers and clients, all worktrees, with a Stop button each. Windows only.",
+      "source": "./mods/dev-servers",
+      "category": "productivity"
     }
   ]
 }
