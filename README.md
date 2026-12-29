@@ -21,6 +21,7 @@ Standalone [Claude Code](https://claude.com/claude-code) skills and mods. Each o
 | [worktree-env](mods/worktree-env/hooks/register.ts) | When a session starts in (or reloads inside) a git worktree, copies `.env*` files (not `*.example`) from the main checkout's root and top-level folders into the same places in the worktree, never overwriting one already there. `/copy-env` runs it on demand. |
 | [no-yes-sir](mods/no-yes-sir/hooks/register.ts) | Adds a system prompt rule so Claude stops acting like a yes-man: before planning or building, it gives a verdict (good, bad, or good with changes) with the main reason, names flaws and simpler options, and waits for an answer when the idea is bad or unclear. |
 | [session-finder](mods/session-finder/hooks/register.tsx) | `/sessions` opens a pane listing every Claude Code session on this machine (title, folder, date, messages). Typing filters the list; Enter (or `/sessions <text>`) searches every transcript and shows matching snippets. Open a session to read its messages, then resume it here (same folder), in a new terminal (Windows), or copy its `claude --resume` command. Needs `node` on PATH. |
+| [dev-servers](mods/dev-servers/hooks/register.tsx) | `/servers` opens a pane listing the dev servers and clients running for this repo, grouped by worktree: folder, ports and age, refreshed every 15s while the pane shows. Stop kills that one's whole process tree (npm, nodemon and children) and leaves the rest running. Windows only; a server whose command line has no path into the repo (a bare `node index.js`) is not listed. |
 
 ## Install
 
@@ -34,6 +35,7 @@ Inside Claude Code:
 /plugin install worktree-env --marketplace gup-abhi/skills-and-mods
 /plugin install no-yes-sir --marketplace gup-abhi/skills-and-mods
 /plugin install session-finder --marketplace gup-abhi/skills-and-mods
+/plugin install dev-servers --marketplace gup-abhi/skills-and-mods
 ```
 
 Where `/plugin` isn't available (for example the VS Code extension), use the CLI from any terminal:
@@ -47,6 +49,7 @@ claude plugin install subagents@gup-abhi
 claude plugin install worktree-env@gup-abhi
 claude plugin install no-yes-sir@gup-abhi
 claude plugin install session-finder@gup-abhi
+claude plugin install dev-servers@gup-abhi
 ```
 
 Skills then run as `/gup-abhi-skills:<skill-name>`, for example `/gup-abhi-skills:code-review-everything`.
